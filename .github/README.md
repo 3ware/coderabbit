@@ -16,10 +16,9 @@ Defines standard Coderabbit configuration for 3ware repositories
 | `reviews.profile`                                         | `chill`                                                                              | Only comment on significant issues                                                                                           |
 | `knowledge_base.code_guidelines.enabled`                  | `false`                                                                              | Stop this repository's agent instructions applying to every repository                                                       |
 | `knowledge_base.*.scope`                                  | `global`                                                                             | Share learnings, issues and PRs across the org                                                                               |
-| `reviews.high_level_summary_in_walkthrough`               | `false`                                                                              | Moves high level summary to the walkthrough to avoid editing the PR body, which skips workflows that ignore `edited` events. |
+| `reviews.high_level_summary_in_walkthrough`               | `true`                                                                               | Moves high level summary to the walkthrough to avoid editing the PR body, which skips workflows that ignore `edited` events. |
 | Extras (poem, fortune, diagrams, labels, reviewers, etc.) | disabled                                                                             | Reduce noise                                                                                                                 |
 | `reviews.auto_review.ignore_title_keywords`               | `wip`, `draft`, `chore(release):`, `ci(trunk):`                                      | Skip non-reviewable PRs                                                                                                      |
-| `reviews.auto_review.ignore_usernames`                    | `3ware[bot]`, `github-actions[bot]`, `renovate[bot]`                                 | Skip bot PRs                                                                                                                 |
 | `reviews.pre_merge_checks.title`                          | `off`                                                                                | PR titles are validated by the PR Check workflow                                                                             |
 | `reviews.tools`                                           | actionlint, checkov, markdownlint, shellcheck, trufflehog, yamllint, zizmor disabled | Overlap with [Trunk](https://trunk.io)                                                                                       |
 | `reviews.path_filters` / `path_instructions`              | empty                                                                                | Set these in the local repository                                                                                            |
@@ -49,4 +48,5 @@ reviews:
     - path: "**/*.tf"
       instructions: |
         Say what to check and what to flag. Concrete rules work better than general advice
+        Consider omitting this if it overlaps with coding guidelines.
 ```
