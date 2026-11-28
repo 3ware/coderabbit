@@ -21,9 +21,8 @@ knowledge_base:
 
 reviews:
   profile: chill
-  # Disable summary in PR body – workflows that ignore `edited` events were being skipped
-  high_level_summary: false
-  # Still include the summary inside CodeRabbit’s walkthrough comment
+  high_level_summary: true
+  # Move the high-level summary into the walkthrough comment instead of the PR body
   high_level_summary_in_walkthrough: true
   # Don't post review details on each review.
   review_status: false
