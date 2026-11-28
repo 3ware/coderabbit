@@ -50,6 +50,7 @@ reviews:
       - "chore(release):"
       - "ci(trunk):"
     ignore_usernames:
+      - chazypro
       - 3ware[bot]
       - github-actions[bot]
       - renovate[bot]
