@@ -54,6 +54,8 @@ reviews:
       - github-actions[bot]
       - renovate[bot]
   finishing_touches:
+    autofix:
+      enabled: false
     docstrings:
       enabled: false
     unit_tests:
