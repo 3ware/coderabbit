@@ -1,0 +1,86 @@
+language: en-GB
+
+tone_instructions: |
+  Provide feedback in a professional, friendly, constructive, and concise tone.
+  Offer clear, specific suggestions and best practices to help enhance the code
+  quality and promote learning. Be concise and only comment on significant issues.
+
+early_access: false
+
+knowledge_base:
+  # Stop this repo's agent instructions becoming review guidelines for every repo
+  code_guidelines:
+    enabled: false
+  # `global` uses the organization's learnings,
+  learnings:
+    scope: global
+  issues:
+    scope: global
+  pull_requests:
+    scope: global
+
+reviews:
+  profile: chill
+  # Disable summary in PR body – workflows that ignore `edited` events were being skipped
+  high_level_summary: false
+  # Still include the summary inside CodeRabbit’s walkthrough comment
+  high_level_summary_in_walkthrough: true
+  # Don't post review details on each review.
+  review_status: false
+  review_info: false
+  commit_status: false
+  # Ensure the walkthrough is visible now that the summary is disabled
+  collapse_walkthrough: false
+  changed_files_summary: false
+  sequence_diagrams: false
+  estimate_code_review_effort: false
+  related_issues: false
+  related_prs: false
+  suggested_labels: false
+  suggested_reviewers: false
+  in_progress_fortune: false
+  poem: false
+  # Define path filters and instructions in the local repository
+  path_filters: []
+  path_instructions: []
+  auto_review:
+    # Keywords are case-insensitive
+    ignore_title_keywords:
+      - wip
+      - draft
+      - "chore(release):"
+      - "ci(trunk):"
+    ignore_usernames:
+      - 3ware[bot]
+      - github-actions[bot]
+      - renovate[bot]
+  finishing_touches:
+    docstrings:
+      enabled: false
+    unit_tests:
+      enabled: false
+  pre_merge_checks:
+    docstrings:
+      mode: "off"
+    title:
+      # PR Check / Validate PR title does this to ensure conventional commit syntax
+      mode: "off"
+  tools:
+    # All tools are enabled by default and relevant tools are determined per project.
+    # Disable tools where Trunk (https://trunk.io) overlaps.
+    actionlint:
+      enabled: false
+    checkov:
+      enabled: false
+    markdownlint:
+      enabled: false
+    shellcheck:
+      enabled: false
+    trufflehog:
+      enabled: false
+    yamllint:
+      enabled: false
+    zizmor:
+      enabled: false
+chat:
+  art: false
