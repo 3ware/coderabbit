@@ -1,14 +1,15 @@
 language: en-GB
 
 tone_instructions: |
-  Provide feedback in a professional, friendly, constructive, and concise tone.
+  Provide feedback in a professional, friendly, constructive and concise tone.
   Offer clear, specific suggestions and best practices to help enhance the code
-  quality and promote learning. Be concise and only comment on significant issues.
+  quality and promote learning.
+  Be concise and only comment on significant issues.
 
 early_access: false
 
 knowledge_base:
-  # Stop this repo's agent instructions becoming review guidelines for every repo
+  # Stop this repo's agent instructions becoming code guidelines for every repo
   code_guidelines:
     enabled: false
   # `global` uses the organization's learnings,
@@ -22,7 +23,7 @@ knowledge_base:
 reviews:
   profile: chill
   high_level_summary: true
-  # Move the high-level summary into the walkthrough comment instead of the PR body
+  # Add the high-level summary into the walkthrough instead of the PR body
   high_level_summary_in_walkthrough: true
   # Don't post review details on each review.
   review_status: false
@@ -50,7 +51,9 @@ reviews:
       - "chore(release):"
       - "ci(trunk):"
     ignore_usernames:
+      # Reduce noise as chazypro is not currently licensed
       - chazypro
+      # Ignore bots as they perform automated tasks that do not require review
       - 3ware[bot]
       - github-actions[bot]
       - renovate[bot]
@@ -65,10 +68,9 @@ reviews:
     docstrings:
       mode: "off"
     title:
-      # PR Check / Validate PR title does this to ensure conventional commit syntax
+      # PR Check does this to ensure conventional commit syntax
       mode: "off"
   tools:
-    # All tools are enabled by default and relevant tools are determined per project.
     # Disable tools where Trunk (https://trunk.io) overlaps.
     actionlint:
       enabled: false
