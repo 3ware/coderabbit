@@ -3,5 +3,13 @@
   "version": "0.2",
   "language": "en-GB",
   "suggestionsTimeout": 5000,
-  "words": ["chazypro", "pullrequest", "threeware"]
+  "words": [
+    "chazypro",
+    "coderabbit",
+    "docstrings",
+    "pullrequest",
+    "shellcheck",
+    "threeware",
+    "zizmor"
+  ]
 }
