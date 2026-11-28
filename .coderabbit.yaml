@@ -1,0 +1,90 @@
+language: en-GB
+
+tone_instructions: |
+  Provide feedback in a professional, friendly, constructive and concise tone.
+  Offer clear, specific suggestions and best practices to help enhance the code
+  quality and promote learning.
+  Be concise and only comment on significant issues.
+
+early_access: false
+
+knowledge_base:
+  # Stop this repo's agent instructions becoming code guidelines for every repo
+  code_guidelines:
+    enabled: false
+  # `global` uses the organization's learnings,
+  learnings:
+    scope: global
+  issues:
+    scope: global
+  pull_requests:
+    scope: global
+
+reviews:
+  profile: chill
+  high_level_summary: true
+  # Add the high-level summary into the walkthrough instead of the PR body
+  high_level_summary_in_walkthrough: true
+  # Don't post review details on each review.
+  review_status: false
+  review_info: false
+  commit_status: false
+  # Ensure the walkthrough is visible now that the summary is disabled
+  collapse_walkthrough: false
+  changed_files_summary: false
+  sequence_diagrams: false
+  estimate_code_review_effort: false
+  related_issues: false
+  related_prs: false
+  suggested_labels: false
+  suggested_reviewers: false
+  in_progress_fortune: false
+  poem: false
+  # Define path filters and instructions in the local repository
+  path_filters: []
+  path_instructions: []
+  auto_review:
+    # Keywords are case-insensitive
+    ignore_title_keywords:
+      - wip
+      - draft
+      - "chore(release):"
+      - "ci(trunk):"
+    ignore_usernames:
+      # Reduce noise as chazypro is not currently licensed
+      - chazypro
+      # Ignore bots as they perform automated tasks that do not require review
+      - 3ware[bot]
+      - github-actions[bot]
+      - renovate[bot]
+  finishing_touches:
+    autofix:
+      enabled: false
+    docstrings:
+      enabled: false
+    unit_tests:
+      enabled: false
+  pre_merge_checks:
+    docstrings:
+      mode: "off"
+    title:
+      # PR Check does this to ensure conventional commit syntax
+      mode: "off"
+  tools:
+    # Disable tools where Trunk (https://trunk.io) overlaps.
+    actionlint:
+      enabled: false
+    checkov:
+      enabled: false
+    markdownlint:
+      enabled: false
+    shellcheck:
+      enabled: false
+    trufflehog:
+      enabled: false
+    yamllint:
+      enabled: false
+    zizmor:
+      enabled: false
+chat:
+  art: false

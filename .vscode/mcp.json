@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "coderabbit-docs": {
+      "type": "http",
+      "url": "https://docs.coderabbit.ai/mcp"
+    }
+  }
+}
