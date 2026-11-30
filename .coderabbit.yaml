@@ -74,6 +74,8 @@ reviews:
     # Disable tools where Trunk (https://trunk.io) overlaps.
     actionlint:
       enabled: false
+    biome:
+      enabled: false
     checkov:
       enabled: false
     markdownlint:
