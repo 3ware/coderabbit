@@ -5,15 +5,8 @@
     "https://raw.githubusercontent.com/googleapis/release-please/": true,
     "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json": true
   },
+  "peacock.color": "#e78a4e",
   "trunk.addToolsToPath": true,
-  "yaml.disableSchemaDetection": [
-    "**/.github/workflows/*.yml",
-    "**/.github/workflows/*.yaml"
-  ],
-  "yaml.schemaStore.enable": true,
-  "yaml.schemas": {
-    "https://static.trunk.io/pub/trunk-yaml-schema.json": ".trunk/trunk.yaml"
-  },
   "workbench.colorCustomizations": {
     "activityBar.activeBackground": "#eda87b",
     "activityBar.activeBorder": "#15202b",
@@ -43,5 +36,12 @@
     "titleBar.inactiveBackground": "#e78a4e99",
     "titleBar.inactiveForeground": "#15202b99"
   },
-  "peacock.color": "#e78a4e"
+  "yaml.disableSchemaDetection": [
+    "**/.github/workflows/*.yml",
+    "**/.github/workflows/*.yaml"
+  ],
+  "yaml.schemaStore.enable": true,
+  "yaml.schemas": {
+    "https://static.trunk.io/pub/trunk-yaml-schema.json": ".trunk/trunk.yaml"
+  }
 }
