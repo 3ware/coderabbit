@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/3ware/coderabbit/compare/v1.0.0...v1.1.0) (2026-11-30)
+
+
+### Features
+
+* **coderabbit:** Disable biome tool ([0322e43](https://github.com/3ware/coderabbit/commit/0322e43698fe151e8fc2240a62cc7328b90989f6))
+
 ## 1.0.0 (2026-11-28)
 
 
