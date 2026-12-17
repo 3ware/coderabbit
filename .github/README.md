@@ -4,7 +4,7 @@ Defines standard Coderabbit configuration for 3ware repositories
 
 <!-- Update the repository slug and CI workflow file name in the badges below. -->
 
-[![GitHub release](https://img.shields.io/github/release/3ware/coderabbit?include_prereleases=&sort=semver&color=green)](https://github.com/3ware/coderabbit/releases/) [![issues - workflows](https://img.shields.io/github/issues/3ware/coderabbit)](https://github.com/3ware/coderabbit/issues) [![CI](https://img.shields.io/github/actions/workflow/status/3ware/coderabbit/pr-check.yaml?label=CI&logo=githubactions&logoColor=white)](https://github.com/3ware/coderabbit/actions/workflows/pr-check.yaml)
+[![GitHub release](https://img.shields.io/github/release/3ware/coderabbit?include_prereleases=&sort=semver&color=green)](https://github.com/3ware/coderabbit/releases/) [![issues - workflows](https://img.shields.io/github/issues/3ware/coderabbit)](https://github.com/3ware/coderabbit/issues) [![CI](https://img.shields.io/github/actions/workflow/status/3ware/coderabbit/pull-request-ci.yaml?label=CI&logo=githubactions&logoColor=white)](https://github.com/3ware/coderabbit/actions/workflows/pull-request-ci.yaml)
 
 ## Configuration
 

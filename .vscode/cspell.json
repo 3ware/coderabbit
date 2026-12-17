@@ -8,6 +8,7 @@
     "coderabbit",
     "coderabbitai",
     "docstrings",
+    "linters",
     "pullrequest",
     "shellcheck",
     "threeware",
