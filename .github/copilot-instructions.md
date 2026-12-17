@@ -23,6 +23,17 @@ Changes here affect reviews across the whole organisation, so keep them delibera
 - Follow `.editorconfig`: 2-space indentation, LF line endings and a final newline.
 - Use British English spelling.
 
+### Code Ownership
+
+- CODEOWNERS assigns `@3ware/repo-maintainers` by default, with explicit exceptions for paths without a designated owner.
+- Keep the paths without a designated code owner in CODEOWNERS and the PR Check `path-filters` list in sync - with the exception of `.github/workflows/pull-request-ci.yaml`.
+
+### Linting and Formatting
+
+- Run `trunk check` to validate preset changes. Use `trunk fmt` to apply configured formatting when needed. The trunk executable is at `.trunk/tools/trunk` if it is not on `PATH`.
+- Keep repo-specific linter configs in `.trunk/configs/`, rather than the repository root.
+- For linters shared by Trunk and CodeRabbit, keep CodeRabbit’s tool disabled where Trunk owns the corresponding check.
+
 ## Project structure
 
 - `.coderabbit.yaml`: the central CodeRabbit configuration.
